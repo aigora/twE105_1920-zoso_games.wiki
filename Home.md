@@ -16,3 +16,6 @@ En cuanto al resultado, final se han podido cumplir los objetivos, incluso añad
 - Cambio de turno: una vez el jugador a realizado sus correspondientes y deseados movimientos, aparece la función fin de turno que pregunta al usuario si ha acabado ya y se desea continuar la con la partida. Posteriormente el turno es cedido al otro jugador.
 - Legada a meta: con otra función nos avisa cuando una pieza haya llegado a la meta, es decir al final del tablero.
 - Fin del juego: por último cuando un jugador consiga mover todas sus fichas hacia la meta, por consecuencia ganando, una función avisará del final de la partida y del ganador.
+#### Ficheros 
+Se han utilizado ficheros para el tablero, los peones (fichas) tanto del jugador uno como del jugador dos.
+Se ha utilizado un fichero en el cual encontramos la información sobre las fichas, con la posición inicial de las fichas tanto del jugador uno como del jugador dos, con las coordenadas que no se pueden jugar en el tablero, incluyendo el centro y las dos casillas.
