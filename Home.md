@@ -17,5 +17,5 @@ En cuanto al resultado, final se han podido cumplir los objetivos, incluso añad
 - Legada a meta: con otra función nos avisa cuando una pieza haya llegado a la meta, es decir al final del tablero.
 - Fin del juego: por último cuando un jugador consiga mover todas sus fichas hacia la meta, por consecuencia ganando, una función avisará del final de la partida y del ganador.
 ### Ficheros 
-Se han utilizado ficheros para el tablero, los peones (fichas) tanto del jugador uno como del jugador dos.
-Se ha utilizado un fichero en el cual encontramos la información sobre las fichas, con la posición inicial de las fichas tanto del jugador uno como del jugador dos, con las coordenadas que no se pueden jugar en el tablero, incluyendo el centro y las dos casillas.
+- Se han utilizado ficheros para el tablero el cual nos proporciona su forma y dimensiones, para obtener los peones (fichas), su forma y su disposición inicial en el tablero. Para el tema de las fichas al haber dos jugadores encontramos dos ficheros, con diferente representación de piezas en cada uno para poder distinguir las de un jugador y otro.
+También incluye las coordenadas del tablero en donde no se pueden realizar movimientos o estacionamientos, lo que incluye el centro y las dos casillas.
