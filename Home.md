@@ -11,5 +11,8 @@ Gracias a determinadas funciones podemos sabes la posición actual de las fichas
 
 En cuanto al resultado, final se han podido cumplir los objetivos, incluso añadiendo alguna función extra.
 ### Funciones que realiza el juego
-- Menú principal: El juego te da la opción de empezar una nueva partida, con combinación básica y de regresar al menú.
-- Piezas y movimiento de piezas: El juego contiene varias funciones que se encargan de: seleccionar las coordenadas de la ficha y revisar si la pieza seleccionada pertenece a ti o al otro jugador. También comprueba si hay o no hay alguna ficha en la casilla seleccionada y si el movimiento es correcto. Otras funciones controlan si es tu turno y la cantidad dependiendo de la posición de la pieza. Y la función fin de turno que pregunta al usuario si desea continuar la partida.
+- Menú principal: el juego te da la opción de empezar una nueva partida, con combinación básica y de regresar al menú.
+- Piezas y movimiento de piezas: el juego contiene varias funciones que se encargan de: seleccionar las coordenadas de la ficha y revisar si la pieza seleccionada pertenece a ti o al otro jugador. También comprueba si hay o no hay alguna ficha en la casilla seleccionada y si el movimiento es correcto. Otras funciones controlan si es tu turno y la cantidad dependiendo de la posición de la pieza. 
+-Cambio de turno: una vez el jugador a realizado sus correspondientes y deseados movimientos, aparece la función fin de turno que pregunta al usuario si ha acabado ya y se desea continuar la con la partida. Posteriormente el turno es cedido al otro jugador.
+_Legada a meta: con otra función nos avisa cuando una pieza haya llegado a la meta, es decir al final del tablero.
+- Fin del juego: por último cuando un jugador consiga mover todas sus fichas hacia la meta, por consecuencia ganando, una función avisará del final de la partida y del ganador.
